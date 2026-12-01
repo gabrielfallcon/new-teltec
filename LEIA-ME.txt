@@ -1,0 +1,5 @@
+TELTEC DATA — HOME ESTÁTICA
+
+Abra index.html no navegador. Os diretórios _next e assets precisam permanecer ao lado do arquivo para carregar estilos, scripts e imagens.
+
+Este arquivo é uma renderização estática da home em português, gerada a partir do build de produção. Formulários e páginas internas que dependem de API ou do servidor Next.js não funcionam nesta cópia estática.
